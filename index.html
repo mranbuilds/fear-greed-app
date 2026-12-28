@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fear & Greed Index</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js for charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <h1>Fear & Greed Index</h1>
+        <p class="tagline">Real-Time Market Sentiment</p>
+        <p class="subtitle">Data from 2005 to Present. Are investors fearful or greedy?</p>
+      </header>
+
+      <main>
+        <div class="insight-box">
+          <div class="insight-header">
+            <h2 class="insight-title">Market Overview</h2>
+          </div>
+          <p class="insight-text" id="market-overview">Loading sentiment...</p>
+        </div>
+
+        <section class="assets" id="assets-container">
+          <!-- Assets will be injected here via JS -->
+        </section>
+
+        <section class="history-section">
+          <h2>Historical Trends</h2>
+          <div class="chart-toggles" id="chart-toggles">
+            <!-- Toggles injected here -->
+          </div>
+          <div class="chart-container">
+            <canvas id="historyChart"></canvas>
+          </div>
+        </section>
+      </main>
+      
+      <footer>
+        <p>Built with Vanilla JS, Vite, and Yahoo Finance Data.</p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
