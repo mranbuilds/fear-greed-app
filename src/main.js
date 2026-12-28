@@ -6,7 +6,7 @@ let appData = null;
 
 async function init() {
   try {
-    const response = await fetch('/data.json');
+    const response = await fetch('./data.json');
     appData = await response.json();
     renderApp(appData);
   } catch (error) {

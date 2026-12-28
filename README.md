@@ -27,6 +27,6 @@ The data is a snapshot: run the fetch script again to update it.
 
 ## Status
 
-The menu bar mode (`npm run start:menubar`) does not work yet: `main.cjs` mixes `import` and `require`.
+`npm run start:menubar` builds the page and runs it as a menu bar app.
 
 Built with vanilla JavaScript, Vite and Chart.js.

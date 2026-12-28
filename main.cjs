@@ -1,5 +1,5 @@
-const { app, nativeImage } from 'electron';
-const { menubar } from 'menubar';
+const { app, nativeImage } = require('electron');
+const { menubar } = require('menubar');
 const path = require('path');
 const fs = require('fs');
 
